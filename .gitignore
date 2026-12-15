@@ -1,0 +1,11 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+bench/
+transcripts.tar.gz
+muse-usage.jsonl
+SUBMIT.md
+*-out.txt
+output/
+__pycache__/
